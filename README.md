@@ -111,11 +111,11 @@ I write regular blog posts, read it on my personal website [<re/code> hive](http
   ✨ [Twitter Tweets Scrapping and Sentiment Analysis](https://github.com/sanjay-kv/Twitter-Tweet-Analysis)<br>
 
   <!--START_SECTION:activity-->
-1. 🗣 Commented on [#1011](https://github.com/recodehive/Support/issues/1011#issuecomment-7273044423) in [recodehive/Support](https://github.com/recodehive/Support)
-2. 🔒 Closed issue [#1011](https://github.com/recodehive/Support/issues/1011) in [recodehive/Support](https://github.com/recodehive/Support)
-3. 🗣 Commented on [#1010](https://github.com/recodehive/Support/issues/1010#issuecomment-7253128513) in [recodehive/Support](https://github.com/recodehive/Support)
-4. 🔒 Closed issue [#1010](https://github.com/recodehive/Support/issues/1010) in [recodehive/Support](https://github.com/recodehive/Support)
-5. 🗣 Commented on [#1009](https://github.com/recodehive/Support/issues/1009#issuecomment-7237152519) in [recodehive/Support](https://github.com/recodehive/Support)
+1. 🔒 Closed issue [#1012](https://github.com/recodehive/Support/issues/1012) in [recodehive/Support](https://github.com/recodehive/Support)
+2. 🗣 Commented on [#1012](https://github.com/recodehive/Support/issues/1012#issuecomment-7388683708) in [recodehive/Support](https://github.com/recodehive/Support)
+3. 🗣 Commented on [#1011](https://github.com/recodehive/Support/issues/1011#issuecomment-7273044423) in [recodehive/Support](https://github.com/recodehive/Support)
+4. 🔒 Closed issue [#1011](https://github.com/recodehive/Support/issues/1011) in [recodehive/Support](https://github.com/recodehive/Support)
+5. 🗣 Commented on [#1010](https://github.com/recodehive/Support/issues/1010#issuecomment-7253128513) in [recodehive/Support](https://github.com/recodehive/Support)
 6. 🎉 Merged PR [#3](https://github.com/sanjay-kv/Sanjay-K-V-resume/pull/3) in [sanjay-kv/Sanjay-K-V-resume](https://github.com/sanjay-kv/Sanjay-K-V-resume)
 -->
   <!--END_SECTION:activity-->
